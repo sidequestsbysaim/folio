@@ -3,7 +3,7 @@
 <p align="center"><strong>A private canvas for collecting ideas and planning creative work.</strong><br>
 Apple silicon · macOS 14 or later · Works offline</p>
 
-<p align="center"><a href="https://github.com/sidequestsbysaim/folio/releases">Releases</a> · <a href="Getting-Started.md">First board</a> · <a href="https://github.com/sidequestsbysaim/folio/issues">Feedback</a></p>
+<p align="center"><a href="https://sidequestsbysaim.github.io/folio/">Website &amp; trailer</a> · <a href="https://github.com/sidequestsbysaim/folio/releases">Releases</a> · <a href="Getting-Started.md">First board</a> · <a href="https://github.com/sidequestsbysaim/folio/issues">Feedback</a></p>
 
 ## [Download Folio 4.0.0 for Apple silicon](https://github.com/sidequestsbysaim/folio/releases/download/v4.0.0/Folio-4.0.0-arm64.zip)
 
@@ -11,7 +11,7 @@ Requires macOS 14 or later. The app is ad hoc signed and has no Apple notarizati
 
 [What changed in 4.0](CHANGELOG.md) · [Download verification](Getting-Started.md#verify-the-download) · [Release assets](https://github.com/sidequestsbysaim/folio/releases/tag/v4.0.0)
 
-GitHub’s **Code → Download ZIP** and automatic source archives contain the documentation. Choose **Folio-4.0.0-arm64.zip** under Assets for the app.
+GitHub’s **Code → Download ZIP** and automatic source archives contain the public site and documentation. Choose **Folio-4.0.0-arm64.zip** under Assets for the app.
 
 ## From a reference to a rough cut
 
