@@ -5,8 +5,13 @@ Apple silicon · macOS 14 or later · Works offline</p>
 
 <p align="center"><a href="https://github.com/sidequestsbysaim/folio/releases">Releases</a> · <a href="Getting-Started.md">First board</a> · <a href="https://github.com/sidequestsbysaim/folio/issues">Feedback</a></p>
 
-> **Preview in development**  
-> The first public download is pending backup, recovery and distribution testing. When it’s available, look for the Mac disk image under Releases. GitHub’s Code → Download ZIP contains documentation only.
+## [Download Folio 4.0.0 for Apple silicon](https://github.com/sidequestsbysaim/folio/releases/download/v4.0.0/Folio-4.0.0-arm64.zip)
+
+Requires macOS 14 or later. The app is ad hoc signed and has no Apple notarization. macOS may block opening it. Read the [installation and backup guide](Getting-Started.md) before updating.
+
+[What changed in 4.0](CHANGELOG.md) · [Download verification](Getting-Started.md#verify-the-download) · [Release assets](https://github.com/sidequestsbysaim/folio/releases/tag/v4.0.0)
+
+GitHub’s **Code → Download ZIP** and automatic source archives contain the documentation. Choose **Folio-4.0.0-arm64.zip** under Assets for the app.
 
 ## From a reference to a rough cut
 
@@ -18,11 +23,18 @@ Drop a photo onto a board. Pin a color palette beside it, sketch the framing and
 | Draw freehand, add shapes and connect ideas | Search board names, notes and tags |
 | Align cards, lock layers and group selections | Open a sub-board for a scene or a separate brief |
 
+## Make the workspace yours
+
+- Open **Settings → Toolbar** to reorder tools or move them into More.
+- Start with a brand identity, storyboard or travel journal template. Save your own layouts from a selection.
+- Import local files with **⇧⌘I**. Export a board with **⇧⌘E**. Choose PDF for review or a Folio project for continued editing.
+- Use **Settings → Backup & restore** to make a verified local copy of the entire workspace.
+
 ## Where your work lives
 
 Folio saves boards and imported images on your Mac. It has no account, cloud sync, analytics or AI features. Opening a web link hands it to your browser. Updates are manual.
 
-This repository hosts public documentation, feedback and future downloads. The application source stays private. [Read the local backup guide](Getting-Started.md#back-up-your-boards).
+This repository hosts public documentation, feedback and compiled downloads. The application source stays private. [Read the local backup guide](Getting-Started.md#back-up-your-boards).
 
 ## Help test Folio
 
